@@ -1,0 +1,41 @@
+# ==============================================================================
+# Git Ignore Configuration
+# ==============================================================================
+
+# Exclude Research Paper directory completely
+paper/
+paper/**
+
+# Python virtual environment
+venv/
+**/venv/
+env/
+ENV/
+*.venv
+
+# Python bytecode & cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Streamlit local config
+.streamlit/secrets.toml
+
+# macOS system metadata
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Large data corpus files (>50MB) and vector store (GitHub limit is 100MB)
+techqa-rag/data/training_dev_technotes.json
+techqa-rag/data/training_dev_technotes.sections.json
+techqa-rag/data/dev_corpus.json
+techqa-rag/data/chunks.json
+techqa-rag/data/validation_technotes.json
+techqa-rag/data/chroma/
+techqa-rag/data/*.tar.gz
